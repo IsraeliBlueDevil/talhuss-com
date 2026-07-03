@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact - Tal Huss</title>
+<meta name="description" content="Get in touch with Tal Huss about product, AI, wine, or anything in between.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,300;1,9..144,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="stylesheet" href="styles.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <nav class="nav-inner" aria-label="Main">
+    <a class="brand" href="index.html">Tal Huss</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle navigation menu">
+      <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+    </button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="tech.html">Tech &amp; AI</a></li>
+      <li><a href="wine.html">Wine</a></li>
+      <li><a href="resume.html">Resume</a></li>
+      <li><a href="contact.html" class="pill" aria-current="page">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main">
+
+  <section class="section">
+    <div class="wrap">
+      <div class="contact-grid">
+
+        <div>
+          <p class="kicker">Contact</p>
+          <h2 style="margin-top: 14px;" class="serif">Say hello</h2>
+          <p class="lede">For product, wine, or anything in between. The fastest way to reach me is the form; the most fun way is Instagram.</p>
+
+          <a class="ig-link" href="https://instagram.com/IsraeliBlueDevil" target="_blank" rel="noopener">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <rect x="2.5" y="2.5" width="19" height="19" rx="5.5" stroke="#6E2B36" stroke-width="1.8"/>
+              <circle cx="12" cy="12" r="4.5" stroke="#6E2B36" stroke-width="1.8"/>
+              <circle cx="17.4" cy="6.6" r="1.4" fill="#C4643B"/>
+            </svg>
+            @IsraeliBlueDevil
+          </a>
+        </div>
+
+        <form class="form-card" id="contact-form" method="POST" action="#" data-endpoint="" novalidate>
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your name" autocomplete="name" required>
+
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="What's on your mind?" required></textarea>
+
+          <!-- Honeypot: humans never see or fill this -->
+          <div class="hp-field" aria-hidden="true">
+            <label for="company">Company</label>
+            <input type="text" id="company" name="company" tabindex="-1" autocomplete="off">
+          </div>
+
+          <button class="btn" type="submit">Send</button>
+
+          <p id="form-status" role="status" aria-live="polite"></p>
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <a class="fbrand" href="index.html">Tal Huss</a>
+    <ul class="footer-links">
+      <li><a href="tech.html">Tech &amp; AI</a></li>
+      <li><a href="wine.html">Wine</a></li>
+      <li><a href="resume.html">Resume</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <span>(c) 2026 Tal Huss. All rights reserved.</span>
+  </div>
+</footer>
+
+</body>
+</html>
