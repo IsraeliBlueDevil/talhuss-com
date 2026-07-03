@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Tech &amp; AI - Tal Huss</title>
-<meta name="description" content="Jobz, the AI recruiting platform founded by Tal Huss, built across web and mobile as a team of specialized AI agents that source, screen, and rank candidates.">
+<meta name="description" content="How Tal Huss is rebuilding hiring with AI: the problem of AI-flooded resumes, his product approach, and two products, VideoMatch and Jobz.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,300;1,9..144,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -15,26 +15,35 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Tal Huss">
 <meta property="og:title" content="Tech &amp; AI - Tal Huss">
-<meta property="og:description" content="Jobz, the AI recruiting platform founded by Tal Huss, built across web and mobile as a team of specialized AI agents.">
+<meta property="og:description" content="How Tal Huss is rebuilding hiring with AI: the problem, his approach, and two products, VideoMatch and Jobz.">
 <meta property="og:image" content="https://talhuss.com/assets/og.jpg">
 <meta property="og:url" content="https://talhuss.com/tech.html">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Tech &amp; AI - Tal Huss">
-<meta name="twitter:description" content="Jobz, the AI recruiting platform founded by Tal Huss, built across web and mobile as a team of specialized AI agents.">
+<meta name="twitter:description" content="How Tal Huss is rebuilding hiring with AI: the problem, his approach, and two products, VideoMatch and Jobz.">
 <meta name="twitter:image" content="https://talhuss.com/assets/og.jpg">
 <link rel="stylesheet" href="styles.css">
 <script src="script.js" defer></script>
 <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "Jobz",
-  "url": "https://www.jobzhr.com",
-  "description": "An AI recruiting platform that gives hiring managers a team of specialized AI agents to source, screen, and rank candidates across web and mobile.",
-  "founder": { "@type": "Person", "name": "Tal Huss", "url": "https://talhuss.com" }
-}
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Jobz",
+    "url": "https://www.jobzhr.com",
+    "description": "A collection of AI agents that help companies hire better and help candidates get found more efficiently.",
+    "founder": { "@type": "Person", "name": "Tal Huss", "url": "https://talhuss.com" }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "VideoMatch",
+    "description": "A two-sided marketplace, a Bumble for jobs, powered by video and AI that connects candidates and hiring managers directly.",
+    "founder": { "@type": "Person", "name": "Tal Huss", "url": "https://talhuss.com" }
+  }
+]
 </script>
 </head>
 <body>
@@ -62,21 +71,72 @@
   <div class="wrap">
     <header class="page-head">
       <p class="kicker">Tech &amp; AI</p>
-      <h1>An AI recruiting company, built agent by agent</h1>
-      <p class="lede">I founded Jobz and lead its product and engineering direction. It runs on web and mobile, orchestrates several large language models, and puts a team of specialized AI agents to work so hiring managers can source and screen in minutes instead of weeks.</p>
+      <h1>Fixing hiring, starting with the problem</h1>
+      <p class="lede">I build AI products for hiring. Not because AI is exciting, but because hiring is broken and, done right, AI is the best tool we have to make it human again.</p>
     </header>
   </div>
 
-  <!-- THE FOUNDER / JOBZ -->
+  <!-- THE PROBLEM -->
   <section class="section">
     <div class="wrap">
-      <p class="kicker">The founder</p>
-      <h2>Jobz, an AI recruiting platform</h2>
+      <p class="kicker">The problem</p>
+      <h2>Hiring was already broken. AI made one part worse.</h2>
       <p class="lede">
-        Every agent below is one system in a larger pipeline: candidate signals are ingested and turned into
-        structured, machine-readable profiles, embedded into a vector space, reasoned over by large language
-        models with retrieval and evaluation loops, then scored against the specific role. The result is a
-        shortlist a hiring manager can trust, with the reasoning shown, not hidden.
+        Hiring was slow and inefficient long before AI. Then generative AI arrived, and every open role
+        started drawing a flood of polished, AI-written resumes that all look perfect. When every applicant
+        looks perfect on paper, the resume stops being a signal at all. Recruiters drown, genuinely strong
+        candidates go unseen, and the layers of middlemen between talent and opportunity only add friction.
+        The volume went up. The signal went down.
+      </p>
+    </div>
+  </section>
+
+  <!-- THE FOUNDER / APPROACH -->
+  <section class="section alt">
+    <div class="wrap">
+      <p class="kicker">The founder</p>
+      <h2>How I build</h2>
+      <p class="lede">
+        I start with people, not technology. Before writing a line of code I sit with the stakeholders,
+        the hiring managers, the recruiters, and the candidates, to find the root problem instead of the
+        loudest symptom. I ran more than 100 discovery interviews, then built small MVPs to test what
+        actually moves the needle rather than what sounds good in a pitch.
+      </p>
+      <p class="lede">
+        Because the whole product runs on language models, I treated evaluation as a first-class discipline:
+        building evals to measure output quality objectively, and comparing several large language models to
+        choose the right one for each task instead of the trendiest. Then I recruited and led a 14-person
+        team and launched two products: VideoMatch and Jobz.
+      </p>
+    </div>
+  </section>
+
+  <!-- VIDEOMATCH -->
+  <section class="section">
+    <div class="wrap">
+      <p class="kicker">Product one</p>
+      <h2>VideoMatch, a Bumble for jobs</h2>
+      <p class="lede">
+        VideoMatch is a two-sided marketplace powered by video and AI. Instead of a flat resume, candidates
+        introduce themselves in a short video; hiring managers browse real people and reach out directly.
+        Video plus AI lets candidates be seen for who they actually are, and lets both sides skip the
+        middleman entirely, connecting talent and opportunity without a recruiter in the middle or a resume
+        black hole in the way.
+      </p>
+    </div>
+  </section>
+
+  <!-- JOBZ -->
+  <section class="section alt">
+    <div class="wrap">
+      <p class="kicker">Product two</p>
+      <h2>Jobz, a team of AI agents</h2>
+      <p class="lede">
+        Jobz is a collection of AI agents that help companies hire better and help candidates get found more
+        efficiently. Each agent owns one part of the pipeline: candidate signals are turned into structured
+        profiles, embedded into a vector space, reasoned over by large language models with retrieval and
+        evaluation loops, then scored against the specific role, so a hiring manager gets a shortlist they can
+        trust, with the reasoning shown, not hidden.
       </p>
 
       <div class="agent-grid">
