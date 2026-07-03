@@ -21,7 +21,8 @@ Tal Huss is a product leader, startup founder, author, and winemaker. He is the 
 ## Pages
 
 - Home: https://talhuss.com/
-- Tech and AI (Jobz + the book): https://talhuss.com/tech.html
+- Tech and AI (Jobz, the AI recruiting platform, and its AI agents): https://talhuss.com/tech.html
 - Wine (Alpha Vineyards): https://talhuss.com/wine.html
+- Recruiting (the book, Humane Recruiting): https://talhuss.com/recruiting.html
 - Resume: https://talhuss.com/resume.html
 - Contact: https://talhuss.com/contact.html
