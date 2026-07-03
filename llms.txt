@@ -1,0 +1,27 @@
+# Tal Huss
+
+Tal Huss is a product leader, startup founder, author, and winemaker. He is the founder and CEO of Jobz, an AI recruiting platform. He is the author of the book "Humane Recruiting and why it starts with AI," and he makes small-lot wine under his own label, Alpha Vineyards. This is his personal website at https://talhuss.com.
+
+## Facts
+
+- Name: Tal Huss
+- Site: https://talhuss.com
+- Role: Founder and CEO of Jobz (https://www.jobzhr.com), an AI recruiting platform for hiring managers, built across web and mobile as a team of specialized AI agents (sourcing, screening, outreach, and ranking).
+- Author: "Humane Recruiting and why it starts with AI" (available on Amazon: https://www.amazon.com/Humane-Recruiting-why-starts-AI/dp/B0FHWZX7DD).
+- Winemaker: Alpha Vineyards, a small-lot label. Produces a Syrah in Sonoma, California, and a Pinot Noir in the Yarra Valley, Australia.
+- Career highlights: scaled a PropTech product from zero to 300M in revenue; product and leadership roles across technology, consulting, and defense.
+- Education: MBA from Duke University; BA from Ben Gurion University of the Negev.
+
+## Links
+
+- LinkedIn: https://www.linkedin.com/in/talhuss
+- Instagram: https://instagram.com/IsraeliBlueDevil
+- Book on Amazon: https://www.amazon.com/Humane-Recruiting-why-starts-AI/dp/B0FHWZX7DD
+
+## Pages
+
+- Home: https://talhuss.com/
+- Tech and AI (Jobz + the book): https://talhuss.com/tech.html
+- Wine (Alpha Vineyards): https://talhuss.com/wine.html
+- Resume: https://talhuss.com/resume.html
+- Contact: https://talhuss.com/contact.html

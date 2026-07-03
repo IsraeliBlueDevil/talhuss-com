@@ -11,7 +11,7 @@
   --card-input: #FDFAF4;
   --ink: #3A2A26;
   --muted: #7A6459;
-  --soft: #A78B72;
+  --soft: #8A6E5C;
   --faint: #B29E8C;
   --burgundy: #6E2B36;
   --terracotta: #C4643B;
@@ -132,7 +132,7 @@ a { color: var(--burgundy); }
 .nav-toggle {
   display: none;
   background: none;
-  border: 1.5px solid var(--border);
+  border: 1.5px solid var(--soft);
   border-radius: 12px;
   padding: 9px 11px;
   cursor: pointer;
@@ -189,7 +189,7 @@ a { color: var(--burgundy); }
 }
 
 .hero .sub {
-  font-size: 15.5px;
+  font-size: 16px;
   color: var(--muted);
   line-height: 1.65;
   margin-top: 16px;
@@ -197,7 +197,7 @@ a { color: var(--burgundy); }
 }
 
 .hero .intro {
-  font-size: 15.5px;
+  font-size: 16px;
   color: var(--muted);
   line-height: 1.7;
   margin-top: 22px;
@@ -247,7 +247,7 @@ a { color: var(--burgundy); }
 }
 
 .section .lede {
-  font-size: 15.5px;
+  font-size: 16px;
   color: var(--muted);
   line-height: 1.65;
   margin-top: 14px;
@@ -267,7 +267,7 @@ a { color: var(--burgundy); }
 }
 
 .page-head .lede {
-  font-size: 15.5px;
+  font-size: 16px;
   color: var(--muted);
   line-height: 1.65;
   margin-top: 16px;
@@ -697,7 +697,7 @@ a { color: var(--burgundy); }
   border-radius: 12px;
   background: var(--card-input);
   font-family: 'Inter', sans-serif;
-  font-size: 14.5px;
+  font-size: 16px;
   padding: 12px 14px;
   color: var(--ink);
   outline: none;
@@ -849,7 +849,8 @@ a { color: var(--burgundy); }
   .footer-inner { padding: 24px 22px; flex-direction: column; text-align: center; }
 
   .section { padding: 56px 0; }
-  .tease-grid, .agent-grid { grid-template-columns: 1fr; }
+  .tease-grid { grid-template-columns: repeat(2, 1fr); }
+  .agent-grid { grid-template-columns: 1fr; }
 
   .wine-card {
     grid-template-columns: 1fr;
