@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Tech &amp; AI - Tal Huss</title>
-<meta name="description" content="How Tal Huss is rebuilding hiring with AI: the problem of AI-flooded resumes, his product approach, and two products, VideoMatch and Jobz.">
+<meta name="description" content="How Tal Huss builds AI products for hiring: LLM fit-scoring, an MCP server for Claude and ChatGPT, a two-sided marketplace, and the multi-service AI architecture behind VideoMatch and Jobz.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,300;1,9..144,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -28,6 +28,39 @@
 <script src="script.js" defer></script>
 <script type="application/ld+json">
 [
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Tal Huss",
+    "url": "https://talhuss.com",
+    "jobTitle": "Founder and CEO, Jobz",
+    "description": "Technical product leader who architects and ships AI products end to end, from LLM infrastructure to a two-sided marketplace and the cloud systems that run it.",
+    "knowsAbout": [
+      "Artificial Intelligence",
+      "Large Language Models (LLMs)",
+      "LLM evaluation and evals",
+      "Prompt engineering",
+      "Google Gemini",
+      "OpenAI",
+      "Model Context Protocol (MCP)",
+      "AI agents and agentic workflows",
+      "Retrieval-augmented generation (RAG)",
+      "Vector embeddings and semantic search",
+      "Elasticsearch",
+      "Two-sided marketplaces",
+      "Recommendation and ranking systems",
+      "Ruby on Rails",
+      "Next.js",
+      "React Native",
+      "Amazon Web Services (AWS)",
+      "Serverless and event-driven architecture",
+      "Webhooks and API integration",
+      "FFmpeg video processing",
+      "CI/CD and DevOps",
+      "Automated testing and QA",
+      "Technical product management"
+    ]
+  },
   {
     "@context": "https://schema.org",
     "@type": "Organization",
@@ -175,6 +208,82 @@
         <div class="agent-card ghost">
           <p>More agents in the works ...</p>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SELECTED TECHNICAL WORK -->
+  <section class="section">
+    <div class="wrap">
+      <p class="kicker">Under the hood</p>
+      <h2>Selected technical work</h2>
+      <p class="lede">
+        A sample of the systems I have architected and shipped, spanning AI, a two-sided marketplace,
+        and the infrastructure that runs it.
+      </p>
+
+      <div class="agent-grid">
+
+        <div class="agent-card">
+          <span class="icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="#C4643B" stroke-width="2"/><circle cx="12" cy="12" r="3.5" stroke="#C4643B" stroke-width="2"/></svg></span>
+          <h3>AI job-fit scoring</h3>
+          <p>An AI engine that reads a resume and a job description and returns a 0 to 100 fit score with the strengths and gaps behind it, the judgment a strong recruiter makes, automated. Built on large language models (Google Gemini) with structured output and resume PDF parsing.</p>
+        </div>
+
+        <div class="agent-card">
+          <span class="icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M6 4 v6 a4 4 0 0 0 4 4 h8" stroke="#C4643B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M6 20 v-6 a4 4 0 0 1 4-4 h8" stroke="#C4643B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="18" cy="8" r="1.7" fill="#C4643B"/><circle cx="18" cy="18" r="1.7" fill="#C4643B"/></svg></span>
+          <h3>LLM infrastructure and multi-model routing</h3>
+          <p>Migrated the AI stack from OpenAI to Google Gemini behind a routing layer that picks the right model for each task. Automated evaluation tests prove the new model scores as well as the old, with a one-line kill switch to roll back, roughly halving response time with no loss in quality.</p>
+        </div>
+
+        <div class="agent-card">
+          <span class="icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M9 7 V4 M15 7 V4 M8 7 h8 v3 a4 4 0 0 1-8 0 z" stroke="#C4643B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 14 v6" stroke="#C4643B" stroke-width="2" stroke-linecap="round"/></svg></span>
+          <h3>Agentic AI distribution (MCP)</h3>
+          <p>Put the product inside Claude and ChatGPT. I built a Model Context Protocol server so anyone can ask their AI assistant whether a job fits them and get the scoring back, including a visual result card in ChatGPT, and listed it in Anthropic's connector directory.</p>
+        </div>
+
+        <div class="agent-card">
+          <span class="icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="10.5" cy="10.5" r="6.5" stroke="#C4643B" stroke-width="2"/><path d="M15.5 15.5 L21 21" stroke="#C4643B" stroke-width="2" stroke-linecap="round"/></svg></span>
+          <h3>AI candidate sourcing and enrichment</h3>
+          <p>An autonomous tool that discovers public professional profiles and uses AI to parse them into clean, structured candidate records, turning messy data into a searchable talent pool with no manual entry and built-in safeguards against duplicates.</p>
+        </div>
+
+        <div class="agent-card">
+          <span class="icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M4 8 h11 M4 8 l3-3 M4 8 l3 3" stroke="#C4643B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 16 H9 M20 16 l-3-3 M20 16 l-3 3" stroke="#C4643B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <h3>Two-sided marketplace matching</h3>
+          <p>The matching core of a two-sided hiring marketplace where candidates and hiring managers connect directly. A swipe-to-match experience ranked by AI fit score, with approval gates so only real, vetted profiles surface, and search ranking on Elasticsearch.</p>
+        </div>
+
+        <div class="agent-card">
+          <span class="icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M3 5 h18 l-7 8 v6 l-4-2 v-4 z" stroke="#C4643B" stroke-width="2" stroke-linejoin="round"/></svg></span>
+          <h3>Candidate web app and conversion funnels</h3>
+          <p>Shipped the candidate web product, create a video profile, check your fit, get daily job matches, and instrumented the full signup funnel to see exactly where users drop off and A/B test the fixes. Built in Next.js with product analytics.</p>
+        </div>
+
+        <div class="agent-card">
+          <span class="icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="5" cy="12" r="2.4" stroke="#C4643B" stroke-width="2"/><circle cx="19" cy="5" r="2.4" stroke="#C4643B" stroke-width="2"/><circle cx="19" cy="19" r="2.4" stroke="#C4643B" stroke-width="2"/><path d="M7.2 11 L16.5 6 M7.2 13 L16.5 18" stroke="#C4643B" stroke-width="2" stroke-linecap="round"/></svg></span>
+          <h3>Multi-service integration architecture</h3>
+          <p>Wired one product across a Rails backend, a Next.js web app, a React Native mobile app and a browser extension, plus a dozen third-party services for video, payments, email, Slack and LinkedIn, coordinated with webhooks and asynchronous pipelines so everything stays in sync.</p>
+        </div>
+
+        <div class="agent-card">
+          <span class="icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 3 l7 3 v5 c0 4-3 7-7 9 -4-2-7-5-7-9 V6 z" stroke="#C4643B" stroke-width="2" stroke-linejoin="round"/><path d="M9 12 l2 2 4-4" stroke="#C4643B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <h3>Automated testing and adversarial QA</h3>
+          <p>The safety net: automated test suites on backend and front-end, end-to-end audits of the async flows, and an adversarial security review that runs before every deploy and has caught real vulnerabilities before they shipped.</p>
+        </div>
+
+        <div class="agent-card">
+          <span class="icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="14" rx="2" stroke="#C4643B" stroke-width="2"/><path d="M10 9 l5 3 -5 3 z" fill="#C4643B"/></svg></span>
+          <h3>Serverless video pipeline</h3>
+          <p>A pipeline that takes a set of short recorded video answers, stitches them into one polished clip with FFmpeg, and attaches it to the user's profile, fully automated through webhooks and cloud storage with no manual editing.</p>
+        </div>
+
+        <div class="agent-card">
+          <span class="icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M7 18 h10 a4 4 0 0 0 0-8 5 5 0 0 0-9.6-1.6 A3.5 3.5 0 0 0 7 18 z" stroke="#C4643B" stroke-width="2" stroke-linejoin="round"/></svg></span>
+          <h3>Cloud infrastructure and observability</h3>
+          <p>Run production infrastructure on AWS, deploys, encrypted secrets and logging, and debug live issues straight from production logs, for example root-causing a login failure by reading the server's request logs. Elastic Beanstalk, Amplify, CloudWatch and CI/CD.</p>
+        </div>
+
       </div>
     </div>
   </section>

@@ -1,6 +1,6 @@
 # Tal Huss
 
-Tal Huss is a product leader, startup founder, author, and winemaker. He is the founder and CEO of Jobz, an AI recruiting platform. He is the author of the book "Humane Recruiting and why it starts with AI," and he makes small-lot wine under his own label, Alpha Vineyards. This is his personal website at https://talhuss.com.
+Tal Huss is a technical product leader, startup founder, author, and winemaker who architects and ships AI products end to end. He is the founder and CEO of Jobz, an AI recruiting platform. He is the author of the book "Humane Recruiting and why it starts with AI," and he makes small-lot wine under his own label, Alpha Vineyards. This is his personal website at https://talhuss.com.
 
 ## Facts
 
@@ -11,6 +11,23 @@ Tal Huss is a product leader, startup founder, author, and winemaker. He is the 
 - Winemaker: Alpha Vineyards, a small-lot label. Produces a Syrah in Sonoma, California, and a Pinot Noir in the Yarra Valley, Australia.
 - Career highlights: scaled a PropTech product from zero to 300M in revenue; product and leadership roles across technology, consulting, and defense.
 - Education: MBA from Duke University; BA from Ben Gurion University of the Negev.
+
+## Technical and AI work
+
+Tal architects and ships AI products end to end. Selected technical work:
+
+- AI job-fit scoring: an LLM engine (Google Gemini) that scores how well a resume matches a job description, with structured output and resume PDF parsing.
+- LLM infrastructure and multi-model routing: migrated the AI stack from OpenAI to Google Gemini behind a per-task model router, with automated evaluations and an instant rollback kill switch, roughly halving latency with no quality loss.
+- Agentic AI distribution: built a Model Context Protocol (MCP) server that runs inside Claude and ChatGPT (OpenAI Apps SDK) and is listed in Anthropic's connector directory.
+- AI candidate sourcing and enrichment: autonomous sourcing that uses LLMs to parse public professional profiles into structured, deduplicated candidate records.
+- Two-sided marketplace matching: candidate-to-hiring-manager matching ranked by AI fit score, with Elasticsearch search ranking and approval gates.
+- Candidate web app and conversion funnels: a Next.js product with instrumented signup funnels and A/B experiments.
+- Multi-service integration: one product across Rails, Next.js, React Native, and a browser extension, plus third-party services (VideoAsk, Stripe, Brevo, Slack, LinkedIn, AWS), coordinated with webhooks and asynchronous pipelines.
+- Automated testing and adversarial QA: RSpec and Jest suites, end-to-end flow audits, and a security review that runs before every deploy.
+- Serverless video pipeline: FFmpeg video stitching triggered by webhooks and stored on AWS S3.
+- Cloud infrastructure and observability: AWS (Elastic Beanstalk, Amplify, CloudWatch, SSM), CI/CD, encrypted secrets, and log-driven production debugging.
+
+Core skills: AI and large language models, LLM evaluation, prompt engineering, Model Context Protocol (MCP), retrieval-augmented generation, vector embeddings, Elasticsearch, two-sided marketplaces, ranking systems, Ruby on Rails, Next.js, React Native, AWS, serverless and event-driven architecture, webhooks, CI/CD, automated testing, and technical product management.
 
 ## Links
 
