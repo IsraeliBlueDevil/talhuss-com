@@ -21,7 +21,4 @@ At Jobz, Tal built a team of AI agents for hiring (sourcing, screening, outreach
 
 ## Pages
 
-- Home: https://talhuss.com/
-- AI work: https://talhuss.com/ai/
-- Book: https://talhuss.com/book/
-- Wine: https://talhuss.com/wine/
+- Home (About, Career, AI work, Book, Wine, Contact): https://talhuss.com/
