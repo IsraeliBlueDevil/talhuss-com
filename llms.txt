@@ -1,45 +1,27 @@
 # Tal Huss
 
-Tal Huss is a technical product leader, startup founder, author, and winemaker who architects and ships AI products end to end. He is the founder and CEO of Jobz, an AI recruiting platform. He is the author of the book "Humane Recruiting and why it starts with AI," and he makes small-lot wine under his own label, Alpha Vineyards. This is his personal website at https://talhuss.com.
+Tal Huss builds businesses with AI. He is VP, AI & New Ventures at Veho, the last-mile delivery platform behind brands like Sephora, Lululemon, and Macy's. Before Veho he founded Jobz, an AI recruiting marketplace, and as VP & General Manager at HomeLight he scaled Simple Sale from zero to $300M in revenue. He is the author of "Humane Recruiting and why it starts with AI" and makes small-lot wine under the Alpha Vineyards label. This is his personal website at https://talhuss.com.
 
 ## Facts
 
 - Name: Tal Huss
-- Site: https://talhuss.com
-- Role: Founder and CEO of Jobz (https://www.jobzhr.com), an AI recruiting platform for hiring managers, built across web and mobile as a team of specialized AI agents (sourcing, screening, outreach, and ranking).
-- Author: "Humane Recruiting and why it starts with AI" (available on Amazon: https://www.amazon.com/Humane-Recruiting-why-starts-AI/dp/B0FHWZX7DD).
-- Winemaker: Alpha Vineyards, a small-lot label. Produces a Syrah in Sonoma, California, and a Pinot Noir in the Yarra Valley, Australia.
-- Career highlights: scaled a PropTech product from zero to 300M in revenue; product and leadership roles across technology, consulting, and defense.
-- Education: MBA from Duke University; BA from Ben Gurion University of the Negev.
+- Current role: VP, AI & New Ventures at Veho (since 2026)
+- Previous: Founder & CEO, Jobz (2023-2026); VP & General Manager, HomeLight (2017-2022); Tech M&A, PwC (2015-2017); Venture Fellow, The Blackstone Group (2014-2015); Head of Deal Desk, Government of Israel (2010-2013); Army Special Forces, Israel Defense Forces
+- Education: MBA, Duke University (Fuqua School of Business); BA, Ben-Gurion University of the Negev
+- Author: "Humane Recruiting and why it starts with AI" (https://www.amazon.com/Humane-Recruiting-why-starts-AI/dp/B0FHWZX7DD)
+- Winemaker: Alpha Vineyards, a small-lot label with a Syrah from Sonoma, California, and a Pinot Noir from the Yarra Valley, Australia. UC Davis certified winemaker.
 
-## Technical and AI work
+## AI work
 
-Tal architects and ships AI products end to end. Selected technical work:
-
-- AI job-fit scoring: an LLM engine (Google Gemini) that scores how well a resume matches a job description, with structured output and resume PDF parsing.
-- LLM infrastructure and multi-model routing: migrated the AI stack from OpenAI to Google Gemini behind a per-task model router, with automated evaluations and an instant rollback kill switch, roughly halving latency with no quality loss.
-- Agentic AI distribution: built a Model Context Protocol (MCP) server that runs inside Claude and ChatGPT (OpenAI Apps SDK) and is listed in Anthropic's connector directory.
-- AI candidate sourcing and enrichment: autonomous sourcing that uses LLMs to parse public professional profiles into structured, deduplicated candidate records.
-- Two-sided marketplace matching: candidate-to-hiring-manager matching ranked by AI fit score, with Elasticsearch search ranking and approval gates.
-- Candidate web app and conversion funnels: a Next.js product with instrumented signup funnels and A/B experiments.
-- Multi-service integration: one product across Rails, Next.js, React Native, and a browser extension, plus third-party services (VideoAsk, Stripe, Brevo, Slack, LinkedIn, AWS), coordinated with webhooks and asynchronous pipelines.
-- Automated testing and adversarial QA: RSpec and Jest suites, end-to-end flow audits, and a security review that runs before every deploy.
-- Serverless video pipeline: FFmpeg video stitching triggered by webhooks and stored on AWS S3.
-- Cloud infrastructure and observability: AWS (Elastic Beanstalk, Amplify, CloudWatch, SSM), CI/CD, encrypted secrets, and log-driven production debugging.
-
-Core skills: AI and large language models, LLM evaluation, prompt engineering, Model Context Protocol (MCP), retrieval-augmented generation, vector embeddings, Elasticsearch, two-sided marketplaces, ranking systems, Ruby on Rails, Next.js, React Native, AWS, serverless and event-driven architecture, webhooks, CI/CD, automated testing, and technical product management.
+At Jobz, Tal built a team of AI agents for hiring (sourcing, screening, outreach, and ranking) with humans making the final call. Selected technical work: an LLM job-fit scoring engine on Google Gemini, multi-model routing with automated evals and instant rollback, a Model Context Protocol (MCP) server that runs inside Claude and ChatGPT and is listed in Anthropic's connector directory, AI candidate sourcing and enrichment, two-sided marketplace matching with Elasticsearch, and production infrastructure on AWS.
 
 ## Links
 
 - LinkedIn: https://www.linkedin.com/in/talhuss
-- Instagram: https://instagram.com/IsraeliBlueDevil
-- Book on Amazon: https://www.amazon.com/Humane-Recruiting-why-starts-AI/dp/B0FHWZX7DD
 
 ## Pages
 
 - Home: https://talhuss.com/
-- Tech and AI (Jobz, the AI recruiting platform, and its AI agents): https://talhuss.com/tech.html
-- Wine (Alpha Vineyards): https://talhuss.com/wine.html
-- Recruiting (the book, Humane Recruiting): https://talhuss.com/recruiting.html
-- Resume: https://talhuss.com/resume.html
-- Contact: https://talhuss.com/contact.html
+- AI work: https://talhuss.com/ai/
+- Book: https://talhuss.com/book/
+- Wine: https://talhuss.com/wine/

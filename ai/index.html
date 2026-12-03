@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI work | Tal Huss</title>
+<meta name="description" content="What Tal Huss built at Jobz: AI agents for hiring, multi-model routing, LLM evaluation, and an MCP server inside Claude and ChatGPT.">
+<link rel="canonical" href="https://talhuss.com/ai/">
+<meta name="theme-color" content="#4a0f24">
+<link rel="preload" href="/assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Tal Huss">
+<meta property="og:title" content="AI work | Tal Huss">
+<meta property="og:description" content="What Tal Huss built at Jobz: AI agents for hiring, multi-model routing, LLM evaluation, and an MCP server inside Claude and ChatGPT.">
+<meta property="og:url" content="https://talhuss.com/ai/">
+<meta property="og:image" content="https://talhuss.com/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script src="/assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="band">
+  <nav class="nav wrap" aria-label="Main">
+    <a class="brand" href="/">Tal Huss</a>
+    <ul>
+      <li><a href="/ai/" aria-current="page">AI work</a></li>
+      <li><a href="/book/">Book</a></li>
+      <li><a href="/wine/">Wine</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-head wrap">
+    <h1 class="page-title">AI work</h1>
+    <p class="lead">Before Veho, I spent three years building AI products with my own capital on the line. This is what I built and how.</p>
+  </div>
+</header>
+
+<main id="main">
+  <section class="section" aria-labelledby="how">
+    <div class="wrap split">
+      <h2 id="how">How I build</h2>
+      <div class="prose">
+        <p>I start with people, not technology. Before writing code, I sit with the people who have the problem, look for the root cause instead of the loudest symptom, and test small MVPs to see what actually moves the needle. For Jobz, that meant more than 100 discovery interviews.</p>
+        <p>Because the product ran on language models, I treated evaluation as a core discipline: evals to measure output quality, and side-by-side model comparisons to pick the right model for each task instead of the trendiest one.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="jobz">
+    <div class="wrap split">
+      <h2 id="jobz">Jobz</h2>
+      <div>
+        <div class="prose">
+          <p>Jobz started as VideoMatch, a two-sided hiring marketplace where candidates introduced themselves in a short video and hiring managers reached out directly, with no recruiter in the middle.</p>
+          <p>I then rebuilt it as a team of AI agents, each owning one part of the hiring pipeline, with humans making the final call. I recruited and led a 14-person team across both products.</p>
+        </div>
+        <dl class="agents">
+          <div><dt>Sourcing agent</dt><dd>Scans public talent signals, removes duplicate identities, and surfaces strong matches before they apply.</dd></div>
+          <div><dt>Screening agent</dt><dd>Reads the resume, portfolio, and answers together and reasons over the full context with an LLM instead of matching keywords.</dd></div>
+          <div><dt>Outreach agent</dt><dd>Drafts first messages grounded in the candidate's real background and the specific role, and learns from reply rates.</dd></div>
+          <div><dt>Ranking agent</dt><dd>Scores each candidate against a rubric built from the job itself and explains every score.</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="section tint" aria-labelledby="built">
+    <div class="wrap split">
+      <h2 id="built">Selected technical work</h2>
+      <div class="items">
+        <div><h3>AI job-fit scoring</h3><p>Reads a resume and a job description and returns a 0 to 100 fit score with the strengths and gaps behind it. Built on Google Gemini with structured output and resume PDF parsing.</p></div>
+        <div><h3>Multi-model routing</h3><p>Moved the AI stack from OpenAI to Gemini behind a router that picks the right model for each task. Automated evals showed quality held, with a one-line rollback, and response time roughly halved.</p></div>
+        <div><h3>AI distribution through MCP</h3><p>A Model Context Protocol server that lets people ask Claude or ChatGPT whether a job fits them and get the score back. Listed in Anthropic's connector directory.</p></div>
+        <div><h3>AI sourcing and enrichment</h3><p>Finds public professional profiles and uses AI to turn them into clean, deduplicated candidate records with no manual entry.</p></div>
+        <div><h3>Marketplace matching</h3><p>Swipe-to-match between candidates and hiring managers, ranked by AI fit score, with approval gates and Elasticsearch search ranking.</p></div>
+        <div><h3>Candidate web app and funnels</h3><p>A Next.js product for video profiles, fit checks, and daily job matches, with the full signup funnel instrumented and A/B tested.</p></div>
+        <div><h3>Multi-service architecture</h3><p>One product across Rails, Next.js, React Native, and a browser extension, plus a dozen third-party services, kept in sync with webhooks and async pipelines.</p></div>
+        <div><h3>Testing and adversarial QA</h3><p>Automated test suites, end-to-end audits, and a security review before every deploy that caught real vulnerabilities before they shipped.</p></div>
+        <div><h3>Serverless video pipeline</h3><p>Stitches short recorded answers into one clip with FFmpeg and attaches it to the user's profile, fully automated.</p></div>
+        <div><h3>Cloud infrastructure</h3><p>Ran production on AWS (Elastic Beanstalk, Amplify, CloudWatch) with CI/CD, encrypted secrets, and debugging straight from production logs.</p></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="band footer" id="contact">
+  <div class="wrap">
+    <h2>Get in touch</h2>
+    <p>Email or LinkedIn is the fastest way to reach me.</p>
+    <div class="actions">
+      <a class="btn btn-solid" href="https://www.linkedin.com/in/talhuss" data-email>Email me</a>
+      <a class="btn btn-line" href="https://www.linkedin.com/in/talhuss">LinkedIn</a>
+    </div>
+    <p class="legal">&copy; 2026 Tal Huss</p>
+  </div>
+</footer>
+</body>
+</html>
