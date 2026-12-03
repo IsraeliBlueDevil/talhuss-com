@@ -1,3 +1,12 @@
+// Email links are put together in the browser so the address is not sitting in the HTML for scrapers.
+(function () {
+  var address = ["hello", "talhuss.com"].join("@");
+  document.querySelectorAll("[data-email]").forEach(function (link) {
+    link.setAttribute("href", "mailto:" + address);
+    if (link.hasAttribute("data-show")) link.textContent = address;
+  });
+})();
+
 // Highlight the chapter you are reading in the left menu.
 (function () {
   var links = Array.prototype.slice.call(document.querySelectorAll(".toc a"));
