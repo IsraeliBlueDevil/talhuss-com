@@ -1,8 +1,3 @@
-// Email links are built here so the address is not sitting in the HTML for scrapers.
-document.querySelectorAll("[data-email]").forEach(function (link) {
-  link.setAttribute("href", "mailto:" + ["huss.tal", "gmail.com"].join("@"));
-});
-
 // Highlight the chapter you are reading in the left menu.
 (function () {
   var links = Array.prototype.slice.call(document.querySelectorAll(".toc a"));

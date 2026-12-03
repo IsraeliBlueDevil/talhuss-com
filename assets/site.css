@@ -127,8 +127,8 @@ a:hover { color: var(--accent); }
 /* About */
 .portrait {
   position: relative;
-  width: min(220px, 60%);
-  margin: 0 0 28px;
+  width: 100%;
+  margin: 0;
   border-radius: 6px;
   overflow: hidden;
   box-shadow: 0 0 0 1px var(--line);
@@ -214,3 +214,8 @@ a:hover { color: var(--accent); }
 }
 
 .entry .thumb { width: 100%; max-width: 120px; }
+
+.contact { display: grid; grid-template-columns: 132px minmax(0, 1fr); gap: 28px; align-items: center; }
+.contact p { margin: 0; }
+@media (max-width: 480px) { .contact { grid-template-columns: 96px minmax(0, 1fr); gap: 20px; } }
+@media (min-width: 1024px) { #contact { min-height: 55vh; margin-bottom: 0; } }
