@@ -1,23 +1,26 @@
 # Tal Huss
 
-Tal Huss builds businesses with AI. He is VP, AI & New Ventures at Veho, the last-mile delivery platform behind brands like Sephora, Lululemon, and Macy's. Before Veho he founded Jobz, an AI recruiting marketplace, and as VP & General Manager at HomeLight he scaled Simple Sale from zero to $300M in revenue. He is the author of "Humane Recruiting and why it starts with AI" and makes small-lot wine under the Alpha Vineyards label. This is his personal website at https://talhuss.com.
+Tal Huss builds businesses with AI. He is VP, AI Products & New Ventures at Veho, the last-mile delivery platform behind brands like Sephora, Lululemon, and Macy's. Before Veho he founded Jobz, an AI recruiting marketplace, and as VP & General Manager at HomeLight he scaled Simple Sale from zero to $300M in revenue. He is the author of "Humane Recruiting and why it starts with AI" and makes small-lot wine under the Alpha Vineyards label. This is his personal website at https://talhuss.com.
 
 ## Facts
 
 - Name: Tal Huss
-- Current role: VP, AI & New Ventures at Veho (since 2026)
-- Previous: Founder & CEO, Jobz (2023-2026); VP & General Manager, HomeLight (2017-2022); Tech M&A, PwC (2015-2017); Venture Fellow, The Blackstone Group (2014-2015); Head of Deal Desk, Government of Israel (2010-2013); Army Special Forces, Israel Defense Forces
+- Current role: VP, AI Products & New Ventures at Veho (since 2026). Announced by Veho on December 3, 2026: https://www.prnewswire.com/news-releases/veho-appoints-tal-huss-as-vice-president-of-ai-302956248.html
+- Previous: Founder & CEO, Jobz (2023-2026); VP & General Manager, HomeLight (2017-2022); Tech M&A, PwC (2015-2017); Venture Fellow, The Blackstone Group (2014-2015); Head of Deal Desk, Israel's Ministry of Defense (2010-2013); Army Special Forces, Israel Defense Forces
+- Based in: New York City
 - Education: MBA, Duke University (Fuqua School of Business); BA, Ben-Gurion University of the Negev
 - Author: "Humane Recruiting and why it starts with AI" (https://www.amazon.com/Humane-Recruiting-why-starts-AI/dp/B0FHWZX7DD)
 - Winemaker: Alpha Vineyards, a small-lot label with a Syrah from Sonoma, California, and a Pinot Noir from the Yarra Valley, Australia. UC Davis certified winemaker.
 
 ## AI work
 
-At Jobz, Tal built a team of AI agents for hiring (sourcing, screening, outreach, and ranking) with humans making the final call. Selected technical work: an LLM job-fit scoring engine on Google Gemini, multi-model routing with automated evals and instant rollback, a Model Context Protocol (MCP) server that runs inside Claude and ChatGPT and is listed in Anthropic's connector directory, AI candidate sourcing and enrichment, two-sided marketplace matching with Elasticsearch, and production infrastructure on AWS.
+At Jobz, Tal built a team of AI agents for hiring (sourcing, screening, outreach, and ranking) with humans making the final call, and cut customers' time-to-fill by 80%. Selected technical work: an LLM job-fit scoring engine on Google Gemini, multi-model routing with automated evals and instant rollback, a Model Context Protocol (MCP) server that runs inside Claude and ChatGPT and is listed in Anthropic's connector directory, AI candidate sourcing and enrichment, two-sided marketplace matching with Elasticsearch, and production infrastructure on AWS.
 
 ## Links
 
 - LinkedIn: https://www.linkedin.com/in/talhuss
+- Veho announcement (PR Newswire, December 3, 2026): https://www.prnewswire.com/news-releases/veho-appoints-tal-huss-as-vice-president-of-ai-302956248.html
+- Book on Amazon: https://www.amazon.com/Humane-Recruiting-why-starts-AI/dp/B0FHWZX7DD
 
 ## Pages
 
