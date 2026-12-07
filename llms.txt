@@ -1,6 +1,6 @@
 # Tal Huss
 
-> Tal Huss is VP, AI & New Ventures at Veho, the AI-powered parcel delivery platform, where he leads company-wide AI strategy and new business lines. He previously founded Jobz, an AI recruiting platform, and as VP & General Manager at HomeLight scaled Simple Sale from zero to $300M in revenue. He is the author of "Humane Recruiting and Why It Starts with AI" and a UC Davis certified winemaker. He lives in New York City. This is his personal website at https://talhuss.com.
+> Tal Huss builds businesses with AI. As VP, AI & New Ventures at Veho, the AI-powered parcel delivery platform, he leads company-wide AI strategy and new business lines. He founded Jobz, an AI recruiting platform built on AI agents, and as VP & General Manager at HomeLight scaled Simple Sale from zero to $300M in revenue. He holds an MBA from Duke and wrote Humane Recruiting. He lives in New York City. This is his personal website at https://talhuss.com.
 
 ## Quick facts
 
@@ -17,10 +17,8 @@
 
 ### VP, AI & New Ventures, Veho (2026 to present)
 Leads company-wide AI strategy and new business lines at Veho, the AI-powered parcel delivery platform for brands including Sephora, Lululemon, and Macy's.
-- Leading Veho's goal of becoming an AI-native company over the next 12 months.
+- Leading Veho's goal of changing how the company operates over the next 12 months by making AI part of how every employee works, builds and solves problems.
 - Putting AI in the hands of every function, not just engineering, so teams can build their own tools and automate their own processes.
-- Redesigning how work gets done end to end, rather than adding AI tools on top of existing workflows.
-- Building new ventures and new lines of business.
 
 ### Founder & CEO, Jobz (2023 to 2026)
 Founded and self-funded Jobz, a two-sided AI hiring marketplace that lets hiring managers source and screen candidates in minutes. Started video-first, then rebuilt the product agent-native.
@@ -31,7 +29,7 @@ Founded and self-funded Jobz, a two-sided AI hiring marketplace that lets hiring
 - Recruited and led a 14-person team.
 
 ### VP & General Manager, HomeLight (2017 to 2022)
-Joined the Google-backed real estate technology company around Series A and stayed through Series D and $700M+ raised. Owned the direct-to-consumer P&L, product roadmap, and go-to-market.
+Joined the real estate technology company around Series A and stayed through Series D. Owned the direct-to-consumer P&L, product roadmap, and go-to-market.
 - Scaled Simple Sale from zero to $300M in revenue, the company's most profitable product line.
 - Grew customer acquisition 10X and top-line revenue 6X while improving profitability by 42%.
 - Led 20+ strategic product partnerships, including Credit Karma and U.S. News.

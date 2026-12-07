@@ -11,7 +11,7 @@
   --bg-raise: rgba(148, 173, 214, 0.06);
   --line: rgba(148, 173, 214, 0.14);
   --text: #9aabc3;
-  --muted: #6e809b;
+  --muted: #7486a1;
   --head: #e7edf6;
   --accent: #f2c46d;
   --accent-soft: rgba(242, 196, 109, 0.1);
@@ -229,3 +229,7 @@ a:hover { color: var(--accent); }
 .facts { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 8px 20px; margin: 28px 0 0; padding: 20px 0 0; border-top: 1px solid var(--line); font-size: 0.9375rem; }
 .facts dt { color: var(--muted); font-size: 0.8125rem; font-weight: 600; letter-spacing: 0.03em; padding-top: 2px; }
 .facts dd { margin: 0; color: var(--text); }
+
+/* Hero proof line and readable paragraph width */
+.proof { margin: 14px 0 0; max-width: 26em; color: var(--text); font-size: 0.9375rem; line-height: 1.55; }
+.chapter > p { max-width: 38rem; }
