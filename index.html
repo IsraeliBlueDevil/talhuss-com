@@ -8,7 +8,7 @@
 <link rel="canonical" href="https://talhuss.com/">
 <meta name="theme-color" content="#0f1a2b">
 <link rel="preload" href="/assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.css?v=5">
+<link rel="stylesheet" href="/assets/site.css?v=6">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
@@ -30,8 +30,10 @@
       "@id": "https://talhuss.com/#page",
       "url": "https://talhuss.com/",
       "name": "Tal Huss",
-      "dateModified": "2026-12-04",
-      "mainEntity": { "@id": "https://talhuss.com/#tal" }
+      "dateModified": "2026-12-07",
+      "mainEntity": {
+        "@id": "https://talhuss.com/#tal"
+      }
     },
     {
       "@type": "Person",
@@ -39,15 +41,66 @@
       "name": "Tal Huss",
       "url": "https://talhuss.com/",
       "image": "https://talhuss.com/assets/tal.jpg",
-      "description": "Tal Huss builds businesses with AI. VP, AI & New Ventures at Veho. Founder of Jobz. Author of Humane Recruiting.",
+      "description": "Tal Huss builds businesses with AI. As VP, AI & New Ventures at Veho, the AI-powered parcel delivery platform, he leads company-wide AI strategy and new business lines. He founded Jobz, an AI recruiting platform built on AI agents that cut customers' time-to-fill by 80%, and as VP & General Manager at HomeLight scaled the company's iBuying product, Simple Sale, from zero to $300M in revenue. He holds an MBA from Duke and wrote Humane Recruiting.",
       "jobTitle": "VP, AI & New Ventures",
-      "worksFor": { "@type": "Organization", "name": "Veho", "url": "https://www.shipveho.com" },
-      "homeLocation": { "@type": "Place", "name": "New York, NY" },
+      "worksFor": {
+        "@type": "Organization",
+        "name": "Veho",
+        "url": "https://www.shipveho.com"
+      },
+      "homeLocation": {
+        "@type": "Place",
+        "name": "New York, NY"
+      },
       "alumniOf": [
-        { "@type": "CollegeOrUniversity", "name": "Duke University, Fuqua School of Business" },
-        { "@type": "CollegeOrUniversity", "name": "Ben-Gurion University of the Negev" }
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Duke University, Fuqua School of Business"
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Ben-Gurion University of the Negev"
+        },
+        {
+          "@type": "Organization",
+          "name": "HomeLight"
+        },
+        {
+          "@type": "Organization",
+          "name": "PwC"
+        },
+        {
+          "@type": "Organization",
+          "name": "The Blackstone Group"
+        },
+        {
+          "@type": "Organization",
+          "name": "Israel Ministry of Defense"
+        },
+        {
+          "@type": "Organization",
+          "name": "Israel Defense Forces"
+        }
       ],
-      "knowsAbout": ["AI products", "AI agents", "Recruiting technology", "Winemaking"],
+      "award": "CEO Award of Excellence, Israel Ministry of Defense",
+      "hasCredential": {
+        "@type": "EducationalOccupationalCredential",
+        "name": "Winemaking Certificate",
+        "recognizedBy": {
+          "@type": "CollegeOrUniversity",
+          "name": "University of California, Davis"
+        }
+      },
+      "knowsAbout": [
+        "AI strategy",
+        "AI agents",
+        "AI products",
+        "Product management",
+        "Go-to-market",
+        "Mergers and acquisitions",
+        "Recruiting technology",
+        "Winemaking"
+      ],
       "sameAs": [
         "https://www.linkedin.com/in/talhuss",
         "https://www.crunchbase.com/person/tal-huss"
@@ -57,13 +110,26 @@
         "headline": "Veho Appoints Tal Huss as Vice President of AI",
         "url": "https://www.prnewswire.com/news-releases/veho-appoints-tal-huss-as-vice-president-of-ai-302956248.html",
         "datePublished": "2026-12-03",
-        "publisher": { "@type": "Organization", "name": "PR Newswire" }
+        "publisher": {
+          "@type": "Organization",
+          "name": "PR Newswire"
+        }
+      }
+    },
+    {
+      "@type": "Organization",
+      "name": "Jobz",
+      "description": "AI recruiting platform",
+      "founder": {
+        "@id": "https://talhuss.com/#tal"
       }
     },
     {
       "@type": "Book",
       "name": "Humane Recruiting and Why It Starts with AI",
-      "author": { "@id": "https://talhuss.com/#tal" },
+      "author": {
+        "@id": "https://talhuss.com/#tal"
+      },
       "url": "https://www.amazon.com/Humane-Recruiting-why-starts-AI/dp/B0FHWZX7DD",
       "image": "https://talhuss.com/assets/book-cover.jpg"
     }
@@ -82,6 +148,7 @@
       <h1><a href="/">Tal Huss</a></h1>
       <p class="role">VP, AI &amp; New Ventures at Veho</p>
       <p class="line">I build businesses with AI.</p>
+      <p class="proof">I took HomeLight's iBuying product from zero to $300M in revenue, founded Jobz, an AI recruiting platform built on AI agents, and now lead AI strategy at Veho.</p>
 
       <nav class="toc" aria-label="Chapters">
         <ul>
@@ -113,10 +180,26 @@
 
     <section class="chapter" id="about" aria-label="About">
       <h2>About</h2>
-      <p>I'm a general manager and product leader. I've owned P&amp;Ls, built teams, and taken products from zero to hundreds of millions in revenue. Now I do it with AI.</p>
-      <p>At <a href="https://www.shipveho.com">Veho</a>, the last-mile delivery platform behind brands like Sephora, Lululemon, and Macy's, I lead AI products and new business lines.</p>
-      <p>Before Veho, I founded Jobz and spent three years shipping production AI with my own capital on the line. Before that, as VP &amp; GM at HomeLight, I scaled Simple Sale from zero to $300M in revenue.</p>
-      <p>Outside work, I wrote <a href="#book">Humane Recruiting</a> and make small-lot <a href="#wine">wine</a> in Sonoma and Australia's Yarra Valley.</p>
+      <p>My work starts with the people who have the problem. I sit with them, find the root cause instead of the loudest symptom, and test small MVPs before scaling what works.</p>
+      <p>Today I'm VP, AI &amp; New Ventures at <a href="https://www.shipveho.com">Veho</a>, the AI-powered parcel delivery platform, where I lead company-wide AI strategy and new business lines (<a href="https://www.prnewswire.com/news-releases/veho-appoints-tal-huss-as-vice-president-of-ai-302956248.html">read Veho's announcement</a>). The goal is to change how Veho operates over the next 12 months, with people in every function, not just engineering, using AI to build their own tools.</p>
+      <p>Before Veho, I founded and ran Jobz, an AI recruiting platform built on AI agents. Before that, I spent five years at HomeLight, rising to VP &amp; General Manager and owning the direct-to-consumer P&amp;L. Earlier, I worked in tech M&amp;A at PwC, as a Venture Fellow at The Blackstone Group, and at Israel's Ministry of Defense, after serving in Army Special Forces, and earned an MBA from Duke. Outside work, I wrote <a href="#book">Humane Recruiting</a> and make small-lot <a href="#wine">wine</a> in Sonoma and Australia's Yarra Valley.</p>
+      <h3 class="subhead">Selected results</h3>
+      <ul class="wins">
+        <li>Built and scaled HomeLight's iBuying product, Simple Sale, from zero to <strong>$300M</strong> in revenue.</li>
+        <li>Grew HomeLight's customer acquisition <strong>10X</strong> and top-line revenue <strong>6X</strong> while improving profitability by <strong>42%</strong>.</li>
+        <li>Cut customers' time-to-fill by <strong>80%</strong> at Jobz, the AI agent recruiting platform I founded.</li>
+        <li>Promoted <strong>four times in five years</strong> at HomeLight, from Series A through Series D and $700M+ raised.</li>
+        <li>Received the <strong>CEO Award of Excellence</strong> at Israel's Ministry of Defense.</li>
+      </ul>
+      <dl class="facts" aria-label="Quick facts">
+        <dt>Current role</dt><dd>VP, AI &amp; New Ventures, Veho (<a href="https://www.prnewswire.com/news-releases/veho-appoints-tal-huss-as-vice-president-of-ai-302956248.html">announced December 2026</a>)</dd>
+        <dt>Focus</dt><dd>AI strategy, AI agents, product leadership, new ventures</dd>
+        <dt>Previously</dt><dd>Founder &amp; CEO, Jobz. VP &amp; General Manager, HomeLight. PwC. The Blackstone Group.</dd>
+        <dt>Education</dt><dd>MBA, Duke University (Fuqua). BA, Ben-Gurion University of the Negev.</dd>
+        <dt>Author</dt><dd>Humane Recruiting and Why It Starts with AI</dd>
+        <dt>Winemaker</dt><dd>Alpha Vineyards. UC Davis certified.</dd>
+        <dt>Based in</dt><dd>New York City</dd>
+      </dl>
     </section>
 
     <section class="chapter" id="career" aria-label="Career">
@@ -126,8 +209,12 @@
           <span class="when">2026 to now</span>
           <div>
             <h3>VP, AI &amp; New Ventures <span class="org">at Veho</span></h3>
-            <p>Leading AI products and new business lines at one of America's largest e-commerce delivery networks.</p>
-            <ul class="tags"><li>AI strategy</li><li>New ventures</li><li>Product</li></ul>
+            <p>Veho is the AI-powered parcel delivery platform for brands like Sephora, Lululemon, and Macy's. I lead company-wide AI strategy and new business lines.</p>
+            <ul class="wins">
+              <li>Leading Veho's goal of changing how the company operates over the next <strong>12 months</strong> by making AI part of how every employee works, builds and solves problems.</li>
+              <li>Putting AI in the hands of every function, not just engineering, so teams can build their own tools and automate their own processes.</li>
+            </ul>
+            <ul class="tags"><li>AI strategy</li><li>AI adoption</li><li>New ventures</li><li>Product</li></ul>
             <a class="more-link" href="https://www.prnewswire.com/news-releases/veho-appoints-tal-huss-as-vice-president-of-ai-302956248.html">Veho's announcement, December 2026 <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a>
           </div>
         </li>
@@ -135,7 +222,14 @@
           <span class="when">2023 to 2026</span>
           <div>
             <h3>Founder &amp; CEO <span class="org">at Jobz</span></h3>
-            <p>Built and self-funded a two-sided AI hiring marketplace from scratch. Started video-first, then rebuilt it agent-native: LLM agents that screen, rank, and reach out to candidates, with humans making the final call. Cut customers' time-to-fill by 80%. Recruited and led a 14-person team.</p>
+            <p>Jobz is a two-sided AI hiring marketplace that lets hiring managers source and screen candidates in minutes. I founded and self-funded it, started video-first, then rebuilt the product agent-native.</p>
+            <ul class="wins">
+              <li>Built a team of AI agents that source, screen, rank, and reach out to candidates, with humans making the final call.</li>
+              <li>Cut customers' time-to-fill by <strong>80%</strong>.</li>
+              <li>Ran <strong>100+</strong> customer discovery interviews. The resulting cross-platform agents, built on three LLMs, lifted end-to-end funnel completion by <strong>70%</strong>.</li>
+              <li>Put Jobz inside Claude and ChatGPT with an MCP server listed in <strong>Anthropic's connector directory</strong>.</li>
+              <li>Recruited and led a <strong>14-person</strong> team, from daily standups to quarterly OKRs.</li>
+            </ul>
             <ul class="tags"><li>LLM agents</li><li>MCP</li><li>Marketplaces</li><li>0 to 1</li></ul>
           </div>
         </li>
@@ -143,35 +237,64 @@
           <span class="when">2017 to 2022</span>
           <div>
             <h3>VP &amp; General Manager <span class="org">at HomeLight</span></h3>
-            <p>Joined around Series A and left after Series D and $700M+ raised. Owned the direct-to-consumer P&amp;L, roadmap, and go-to-market. Scaled Simple Sale from zero to $300M in revenue, the company's most profitable product line. Led a team of 20 across product, sales, and operations, and was promoted four times in five years.</p>
-            <ul class="tags"><li>P&amp;L</li><li>Go-to-market</li><li>Scaling</li></ul>
+            <p>HomeLight is a Google-backed real estate technology company. I joined around Series A, stayed through Series D and <strong>$700M+</strong> raised, and owned the direct-to-consumer P&amp;L, product roadmap, and go-to-market.</p>
+            <ul class="wins">
+              <li>Built and scaled Simple Sale, HomeLight's iBuying product, from zero to <strong>$300M</strong> in revenue, the company's most profitable product line.</li>
+              <li>Grew customer acquisition <strong>10X</strong> and top-line revenue <strong>6X</strong> while improving profitability by <strong>42%</strong>.</li>
+              <li>Led <strong>20+</strong> strategic product partnerships, including Credit Karma and U.S. News.</li>
+              <li>Led a <strong>20-person</strong> team across product, sales, and operations. Promoted <strong>four times in five years</strong>.</li>
+            </ul>
+            <ul class="tags"><li>P&amp;L</li><li>Go-to-market</li><li>Partnerships</li><li>Scaling</li></ul>
           </div>
         </li>
         <li class="entry">
           <span class="when">2015 to 2017</span>
-          <div><h3>Tech M&amp;A <span class="org">at PwC</span></h3></div>
+          <div>
+            <h3>Senior Management Consultant, Tech M&amp;A <span class="org">at PwC</span></h3>
+            <p>Advised C-suite technology executives on mergers and acquisitions, from due diligence through post-merger integration.</p>
+            <ul class="wins">
+              <li>Partnered with a leading global online travel company to set its post-acquisition go-to-market strategy.</li>
+              <li>Co-led an M&amp;A deal analytics initiative across the advisory group that won a <strong>$1M</strong> advisory contract within three months of launch.</li>
+            </ul>
+            <ul class="tags"><li>M&amp;A</li><li>Due diligence</li><li>Go-to-market</li></ul>
+          </div>
         </li>
         <li class="entry">
           <span class="when">2014 to 2015</span>
-          <div><h3>Venture Fellow <span class="org">at The Blackstone Group</span></h3></div>
+          <div>
+            <h3>Venture Fellow <span class="org">at The Blackstone Group</span></h3>
+            <p>Worked in Blackstone's startup incubator, which invests in early-stage companies and mentors their CEOs on growth and funding.</p>
+            <ul class="wins">
+              <li>Advised a food startup's leadership on partnerships and go-to-market, leading to two contracts with nationwide food chains and a <strong>45%</strong> sales increase.</li>
+              <li>Renegotiated a North Carolina brewery's contracts, saving <strong>$1.5M</strong> a year.</li>
+            </ul>
+            <ul class="tags"><li>Venture</li><li>Go-to-market</li><li>Negotiation</li></ul>
+          </div>
         </li>
         <li class="entry">
           <span class="when">2010 to 2013</span>
-          <div><h3>Head of Deal Desk <span class="org">at Israel's Ministry of Defense</span></h3></div>
+          <div>
+            <h3>Head of Deal Desk <span class="org">at Israel's Ministry of Defense</span></h3>
+            <p>Ran the deal desk at Israel's defense procurement mission to the United States, which negotiates about <strong>$3.5B</strong> in contracts a year on behalf of the Israel Defense Forces.</p>
+            <ul class="wins">
+              <li>Received the <strong>CEO Award of Excellence</strong> for leading the team that built the mission's first vendor analytics platform, projected to raise productivity by 5% and reduce legal disputes.</li>
+            </ul>
+            <ul class="tags"><li>Procurement</li><li>Negotiation</li><li>Analytics</li></ul>
+          </div>
         </li>
         <li class="entry">
-          <span class="when">Earlier</span>
+          <span class="when">2001 to 2004</span>
           <div><h3>Army Special Forces <span class="org">at Israel Defense Forces</span></h3></div>
         </li>
       </ol>
-      <p class="edu"><strong>Education.</strong> MBA, Duke University (Fuqua). BA, Ben-Gurion University of the Negev.</p>
+      <p class="edu"><strong>Education.</strong> MBA, Duke University, Fuqua School of Business. BA in Business Management, Ben-Gurion University of the Negev.</p>
       <a class="more-link" href="https://www.linkedin.com/in/talhuss">Full background on LinkedIn <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a>
     </section>
 
     <section class="chapter" id="ai" aria-label="AI work">
       <h2>AI work</h2>
-      <p>I start with people, not technology: sit with the people who have the problem, find the root cause instead of the loudest symptom, and test small MVPs to see what moves the needle. For Jobz, that meant more than 100 discovery interviews.</p>
-      <p>Because the product ran on language models, I treated evaluation as a core discipline: evals to measure output quality, and side-by-side model comparisons to pick the right model for each task, not the trendiest one.</p>
+      <p>My approach to AI starts with people, not technology. I sit with the people who have the problem, find the root cause instead of the loudest symptom, and test small MVPs to see what actually works. At Jobz, that meant more than 100 discovery interviews.</p>
+      <p>Because the product ran on language models, I treated evaluation as a core discipline: automated evals to measure output quality, and side-by-side model comparisons to choose the right model for each task rather than the most fashionable one. At Veho, I'm applying the same discipline across a whole company: AI that people in every function can use to build their own tools.</p>
 
       <h3 class="subhead">What I built at Jobz</h3>
       <ul class="entries">
@@ -179,7 +302,7 @@
           <span class="when">Agents</span>
           <div>
             <h3>A team of AI agents for hiring</h3>
-            <p>Sourcing, screening, outreach, and ranking agents, each owning one part of the pipeline. They reason over a candidate's full context instead of matching keywords, and explain every score.</p>
+            <p>Sourcing, screening, outreach, and ranking agents, each owning one part of the pipeline and built across three LLMs. They reason over a candidate's full context instead of matching keywords, and explain every score.</p>
             <ul class="tags"><li>LLM agents</li><li>Embeddings</li><li>Evals</li></ul>
           </div>
         </li>
@@ -241,6 +364,7 @@
           <p>What if the technology that made hiring feel cold is also our best chance to make it human again?</p>
           <p>The book looks at three forces reshaping how people and work find each other: a generation that expects personalized career search, AI that can recognize potential regardless of how it's packaged, and the skills-first shift away from degree requirements that exclude 64% of adults.</p>
           <p>It shows why the arms race between bot-written applications and algorithmic screeners makes hiring worse, and a path where AI handles the complexity so people can focus on relationships and potential.</p>
+          <p>I wrote it while building AI hiring products at Jobz, so it comes from shipping the technology, not just studying it.</p>
           <a class="more-link" href="https://www.amazon.com/Humane-Recruiting-why-starts-AI/dp/B0FHWZX7DD">Get it on Amazon <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a>
         </div>
       </div>
@@ -276,13 +400,15 @@
           <img class="color" src="/assets/tal.jpg" alt="" width="640" height="640" loading="lazy">
         </figure>
         <div>
-          <p>Email me at <a href="https://www.linkedin.com/in/talhuss" data-email data-show>hello at talhuss.com</a> or send a message on LinkedIn.</p>
+          <p>Contact me at <a href="https://www.linkedin.com/in/talhuss" data-email data-show>hello at talhuss.com</a> or send a message on LinkedIn.</p>
           <div class="contact-actions">
             <a class="btn" href="https://www.linkedin.com/in/talhuss" data-email>Email me</a>
             <a class="btn" href="https://www.linkedin.com/in/talhuss">LinkedIn</a>
           </div>
         </div>
       </div>
+      <h3 class="subhead">Short bio</h3>
+      <p>Tal Huss builds businesses with AI. As VP, AI &amp; New Ventures at Veho, the AI-powered parcel delivery platform, he leads company-wide AI strategy and new business lines. He founded Jobz, an AI recruiting platform built on AI agents that cut customers' time-to-fill by 80%, and as VP &amp; General Manager at HomeLight scaled the company's iBuying product, Simple Sale, from zero to $300M in revenue. He holds an MBA from Duke and wrote Humane Recruiting.</p>
       <p class="fineprint" style="margin-top: 56px">&copy; 2026 Tal Huss. Based in New York City.</p>
     </section>
 
