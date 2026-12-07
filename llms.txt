@@ -1,6 +1,6 @@
 # Tal Huss
 
-> Tal Huss builds businesses with AI. As VP, AI & New Ventures at Veho, the AI-powered parcel delivery platform, he leads company-wide AI strategy and new business lines. He founded Jobz, an AI recruiting platform built on AI agents, and as VP & General Manager at HomeLight scaled Simple Sale from zero to $300M in revenue. He holds an MBA from Duke and wrote Humane Recruiting. He lives in New York City. This is his personal website at https://talhuss.com.
+> Tal Huss builds businesses with AI. As VP, AI & New Ventures at Veho, the AI-powered parcel delivery platform, he leads company-wide AI strategy and new business lines. He founded Jobz, an AI recruiting platform built on AI agents that cut customers' time-to-fill by 80%, and as VP & General Manager at HomeLight scaled the company's iBuying product, Simple Sale, from zero to $300M in revenue. He holds an MBA from Duke and wrote Humane Recruiting. He lives in New York City. This is his personal website at https://talhuss.com.
 
 ## Quick facts
 
@@ -13,24 +13,32 @@
 - Winemaker: Alpha Vineyards, a small-lot label with a Syrah from Sonoma, California, and a Pinot Noir from the Yarra Valley, Australia. UC Davis certified.
 - Award: CEO Award of Excellence, Israel Ministry of Defense
 
+## Selected results
+
+- Built and scaled HomeLight's iBuying product, Simple Sale, from zero to $300M in revenue.
+- Grew HomeLight's customer acquisition 10X and top-line revenue 6X while improving profitability by 42%.
+- Cut customers' time-to-fill by 80% at Jobz, the AI agent recruiting platform he founded.
+- Promoted four times in five years at HomeLight, from Series A through Series D and $700M+ raised.
+- Received the CEO Award of Excellence at Israel's Ministry of Defense.
+
 ## Career
 
 ### VP, AI & New Ventures, Veho (2026 to present)
-Leads company-wide AI strategy and new business lines at Veho, the AI-powered parcel delivery platform for brands including Sephora, Lululemon, and Macy's.
+Veho is the AI-powered parcel delivery platform for brands like Sephora, Lululemon, and Macy's. Tal leads company-wide AI strategy and new business lines. Announcement: https://www.prnewswire.com/news-releases/veho-appoints-tal-huss-as-vice-president-of-ai-302956248.html
 - Leading Veho's goal of changing how the company operates over the next 12 months by making AI part of how every employee works, builds and solves problems.
 - Putting AI in the hands of every function, not just engineering, so teams can build their own tools and automate their own processes.
 
 ### Founder & CEO, Jobz (2023 to 2026)
-Founded and self-funded Jobz, a two-sided AI hiring marketplace that lets hiring managers source and screen candidates in minutes. Started video-first, then rebuilt the product agent-native.
+Jobz is a two-sided AI hiring marketplace that lets hiring managers source and screen candidates in minutes. Tal founded and self-funded it, started video-first, then rebuilt the product agent-native.
 - Built a team of AI agents that source, screen, rank, and reach out to candidates, with humans making the final call.
 - Cut customers' time-to-fill by 80%.
-- Ran more than 100 customer discovery interviews. The result: cross-platform agents built on three LLMs and a 70% increase in end-to-end funnel completion.
-- Shipped a Model Context Protocol (MCP) server that runs inside Claude and ChatGPT, listed in Anthropic's connector directory.
-- Recruited and led a 14-person team.
+- Ran 100+ customer discovery interviews. The resulting cross-platform agents, built on three LLMs, lifted end-to-end funnel completion by 70%.
+- Put Jobz inside Claude and ChatGPT with a Model Context Protocol (MCP) server listed in Anthropic's connector directory.
+- Recruited and led a 14-person team, from daily standups to quarterly OKRs.
 
 ### VP & General Manager, HomeLight (2017 to 2022)
-Joined the real estate technology company around Series A and stayed through Series D. Owned the direct-to-consumer P&L, product roadmap, and go-to-market.
-- Scaled Simple Sale from zero to $300M in revenue, the company's most profitable product line.
+HomeLight is a Google-backed real estate technology company. Tal joined around Series A, stayed through Series D and $700M+ raised, and owned the direct-to-consumer P&L, product roadmap, and go-to-market.
+- Built and scaled Simple Sale, HomeLight's iBuying product, from zero to $300M in revenue, the company's most profitable product line.
 - Grew customer acquisition 10X and top-line revenue 6X while improving profitability by 42%.
 - Led 20+ strategic product partnerships, including Credit Karma and U.S. News.
 - Led a 20-person team across product, sales, and operations. Promoted four times in five years.
