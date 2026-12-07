@@ -1,28 +1,71 @@
 # Tal Huss
 
-Tal Huss builds businesses with AI. He is VP, AI & New Ventures at Veho, the last-mile delivery platform behind brands like Sephora, Lululemon, and Macy's. Before Veho he founded Jobz, an AI recruiting marketplace, and as VP & General Manager at HomeLight he scaled Simple Sale from zero to $300M in revenue. He is the author of "Humane Recruiting and why it starts with AI" and makes small-lot wine under the Alpha Vineyards label. This is his personal website at https://talhuss.com.
+> Tal Huss is VP, AI & New Ventures at Veho, the AI-powered parcel delivery platform, where he leads company-wide AI strategy and new business lines. He previously founded Jobz, an AI recruiting platform, and as VP & General Manager at HomeLight scaled Simple Sale from zero to $300M in revenue. He is the author of "Humane Recruiting and Why It Starts with AI" and a UC Davis certified winemaker. He lives in New York City. This is his personal website at https://talhuss.com.
 
-## Facts
+## Quick facts
 
 - Name: Tal Huss
 - Current role: VP, AI & New Ventures at Veho (since 2026). Announced by Veho on December 3, 2026: https://www.prnewswire.com/news-releases/veho-appoints-tal-huss-as-vice-president-of-ai-302956248.html
-- Previous: Founder & CEO, Jobz (2023-2026); VP & General Manager, HomeLight (2017-2022); Tech M&A, PwC (2015-2017); Venture Fellow, The Blackstone Group (2014-2015); Head of Deal Desk, Israel's Ministry of Defense (2010-2013); Army Special Forces, Israel Defense Forces
+- Focus: AI strategy, AI agents, AI products, product leadership, new ventures
 - Based in: New York City
-- Education: MBA, Duke University (Fuqua School of Business); BA, Ben-Gurion University of the Negev
-- Author: "Humane Recruiting and why it starts with AI" (https://www.amazon.com/Humane-Recruiting-why-starts-AI/dp/B0FHWZX7DD)
-- Winemaker: Alpha Vineyards, a small-lot label with a Syrah from Sonoma, California, and a Pinot Noir from the Yarra Valley, Australia. UC Davis certified winemaker.
+- Education: MBA, Duke University (Fuqua School of Business); BA in Business Management, Ben-Gurion University of the Negev
+- Author: "Humane Recruiting and Why It Starts with AI" (https://www.amazon.com/Humane-Recruiting-why-starts-AI/dp/B0FHWZX7DD)
+- Winemaker: Alpha Vineyards, a small-lot label with a Syrah from Sonoma, California, and a Pinot Noir from the Yarra Valley, Australia. UC Davis certified.
+- Award: CEO Award of Excellence, Israel Ministry of Defense
+
+## Career
+
+### VP, AI & New Ventures, Veho (2026 to present)
+Leads company-wide AI strategy and new business lines at Veho, the AI-powered parcel delivery platform for brands including Sephora, Lululemon, and Macy's.
+- Leading Veho's goal of becoming an AI-native company over the next 12 months.
+- Putting AI in the hands of every function, not just engineering, so teams can build their own tools and automate their own processes.
+- Redesigning how work gets done end to end, rather than adding AI tools on top of existing workflows.
+- Building new ventures and new lines of business.
+
+### Founder & CEO, Jobz (2023 to 2026)
+Founded and self-funded Jobz, a two-sided AI hiring marketplace that lets hiring managers source and screen candidates in minutes. Started video-first, then rebuilt the product agent-native.
+- Built a team of AI agents that source, screen, rank, and reach out to candidates, with humans making the final call.
+- Cut customers' time-to-fill by 80%.
+- Ran more than 100 customer discovery interviews. The result: cross-platform agents built on three LLMs and a 70% increase in end-to-end funnel completion.
+- Shipped a Model Context Protocol (MCP) server that runs inside Claude and ChatGPT, listed in Anthropic's connector directory.
+- Recruited and led a 14-person team.
+
+### VP & General Manager, HomeLight (2017 to 2022)
+Joined the Google-backed real estate technology company around Series A and stayed through Series D and $700M+ raised. Owned the direct-to-consumer P&L, product roadmap, and go-to-market.
+- Scaled Simple Sale from zero to $300M in revenue, the company's most profitable product line.
+- Grew customer acquisition 10X and top-line revenue 6X while improving profitability by 42%.
+- Led 20+ strategic product partnerships, including Credit Karma and U.S. News.
+- Led a 20-person team across product, sales, and operations. Promoted four times in five years.
+
+### Senior Management Consultant, Tech M&A, PwC (2015 to 2017)
+Advised C-suite technology executives on mergers and acquisitions, from due diligence through post-merger integration.
+- Partnered with a leading global online travel company to set its post-acquisition go-to-market strategy.
+- Co-led an M&A deal analytics initiative across the advisory group that won a $1M advisory contract within three months of launch.
+
+### Venture Fellow, The Blackstone Group (2014 to 2015)
+Worked in Blackstone's startup incubator, which invests in early-stage companies and mentors their CEOs on growth and funding.
+- Advised a food startup's leadership on partnerships and go-to-market, leading to two contracts with nationwide food chains and a 45% sales increase.
+- Renegotiated a North Carolina brewery's contracts, saving $1.5M a year.
+
+### Head of Deal Desk, Israel's Ministry of Defense (2010 to 2013)
+Ran the deal desk at Israel's defense procurement mission to the United States, which negotiates about $3.5B in contracts a year on behalf of the Israel Defense Forces.
+- Received the CEO Award of Excellence for leading the team that built the mission's first vendor analytics platform.
+
+### Army Special Forces, Israel Defense Forces (2001 to 2004)
 
 ## AI work
 
-At Jobz, Tal built a team of AI agents for hiring (sourcing, screening, outreach, and ranking) with humans making the final call, and cut customers' time-to-fill by 80%. Selected technical work: an LLM job-fit scoring engine on Google Gemini, multi-model routing with automated evals and instant rollback, a Model Context Protocol (MCP) server that runs inside Claude and ChatGPT and is listed in Anthropic's connector directory, AI candidate sourcing and enrichment, two-sided marketplace matching with Elasticsearch, and production infrastructure on AWS.
+Tal's approach to AI starts with people: find the root cause of a problem, test small MVPs, and treat evaluation as a core discipline (automated evals and side-by-side model comparisons to choose the right model for each task). Selected technical work at Jobz: a team of sourcing, screening, outreach, and ranking agents; an LLM job-fit scoring engine on Google Gemini; multi-model routing with automated evals and one-line rollback; an MCP server inside Claude and ChatGPT; AI candidate sourcing and enrichment; two-sided marketplace matching with Elasticsearch; and production infrastructure on AWS.
+
+## Book
+
+"Humane Recruiting and Why It Starts with AI" asks whether the technology that made hiring feel cold can make it human again. It covers three forces reshaping how people and work find each other: a generation that expects personalized career search, AI that can recognize potential regardless of how it's packaged, and the skills-first shift away from degree requirements. Tal wrote it while building AI hiring products at Jobz.
 
 ## Links
 
+- Website: https://talhuss.com/
 - LinkedIn: https://www.linkedin.com/in/talhuss
 - Crunchbase: https://www.crunchbase.com/person/tal-huss
 - Veho announcement (PR Newswire, December 3, 2026): https://www.prnewswire.com/news-releases/veho-appoints-tal-huss-as-vice-president-of-ai-302956248.html
 - Book on Amazon: https://www.amazon.com/Humane-Recruiting-why-starts-AI/dp/B0FHWZX7DD
-
-## Pages
-
-- Home (About, Career, AI work, Book, Wine, Contact): https://talhuss.com/
+- Contact: hello at talhuss.com

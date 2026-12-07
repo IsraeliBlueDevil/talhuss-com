@@ -219,3 +219,13 @@ a:hover { color: var(--accent); }
 .contact p { margin: 0; }
 @media (max-width: 480px) { .contact { grid-template-columns: 96px minmax(0, 1fr); gap: 20px; } }
 @media (min-width: 1024px) { #contact { min-height: 55vh; margin-bottom: 0; } }
+
+/* Outcome bullets inside entries */
+.wins { margin: 10px 0 0; padding: 0 0 0 1.1em; font-size: 0.9375rem; line-height: 1.6; }
+.wins li { margin: 4px 0 0; padding-left: 2px; }
+.wins li::marker { color: var(--accent); }
+
+/* Quick facts */
+.facts { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 8px 20px; margin: 28px 0 0; padding: 20px 0 0; border-top: 1px solid var(--line); font-size: 0.9375rem; }
+.facts dt { color: var(--muted); font-size: 0.8125rem; font-weight: 600; letter-spacing: 0.03em; padding-top: 2px; }
+.facts dd { margin: 0; color: var(--text); }
